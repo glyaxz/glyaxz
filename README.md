@@ -1,41 +1,110 @@
-### 👋 Hello GitHub 
+# 👋 Hello GitHub!
+
+## 🚀 About Me
+
+I'm **Javier García Ruiz**, a Systems & Cloud Engineer based in Spain, focused on Linux infrastructure, Kubernetes platforms, cloud technologies, automation, and cybersecurity.
+
+- 💼 Hybrid Operations Technician @ T-Systems Iberia
+- ☁️ Cloud & Platform Engineering Enthusiast
+- 🐧 Linux Administrator
+- ☸️ Kubernetes & OpenShift Administrator
+- 🔐 Cybersecurity & Hardening Enthusiast
+- 🎓 Multiplatform Application Developer
+- 🎓 Network Systems & Administration Technician
+- 📍 Granada, Spain
 
 ---
-### 🙋‍♂️ About me:
 
-· 👨‍🦱 ⇒ Javier García <br>
-· 🌱 ⇒ 20-yo <br>
-· 🏳️ ⇒ Live on Granada, Spain <br>
-· 🎓 ⇒ Multiplatform Apps Developer and OS & Network Technician <br>
+## 🛠️ Core Technologies
 
----
-### 🤸 Social Skills
+### Cloud & Infrastructure
 
-- [x] Team-Mate
-- [x] Patience
-- [x] Positivity
-- [x] Spreading Happyness
-- [ ] Giving up
+- Microsoft Azure
+- AWS
+- Google Cloud Platform
+- Open Telekom Cloud
+- VMware vSphere
+- Hyper-V
+- KVM
+- Oracle VM
 
----
-### 💻 Programming Skills
-- Java
-- Python
-- HTML
-- CSS
-- PHP
-  - Laravel
-- JavaScript
-  - jQuery
-- Bash
-  
+### Containers & Platform Engineering
 
-### 💻 SYSAdmin Skills
-- Docker
-- Virtualization
-- Linux-based Services
-- Windows-based Services
-- Active Directory
 - Kubernetes
+- OpenShift
+- Docker
 - Helm
+- Container Runtime Management
+
+### Operating Systems
+
+- Linux
+- Windows Server
+- Solaris
+
+### Automation & Scripting
+
+- Bash
+- Python
+- Infrastructure Automation
+- DevOps Practices
+
+### Monitoring & Observability
+
+- OBM
+- System Monitoring
+- Incident Response
+- Performance Analysis
+
+### Databases
+
+- Oracle Database
+- PostgreSQL
+- MySQL
+
+### Middleware
+
+- Apache HTTP Server
+- Tomcat
+- Oracle WebLogic
+
 ---
+
+## 🤝 Soft Skills
+
+- ✅ Team Player
+- ✅ Problem Solving
+- ✅ Continuous Learning
+- ✅ Adaptability
+- ✅ Patience
+- ✅ Positive Mindset
+- ✅ Knowledge Sharing
+
+---
+
+## 📜 Certifications
+
+- 🏆 Kubernetes and Cloud Native Associate (KCNA)
+- 🏆 Microsoft Certified: Azure Fundamentals (AZ-900)
+- 🏆 Kubernetes and Cloud Native Essentials (LFS250)
+
+---
+
+## 🎯 Current Focus
+
+- Platform Engineering
+- Kubernetes Administration
+- Cloud Architecture
+- Linux Infrastructure
+- DevOps & Automation
+- Observability
+- DevSecOps
+- Cybersecurity
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/jgarciar1803
+
+> Building reliable, scalable and secure infrastructure one deployment at a time.
