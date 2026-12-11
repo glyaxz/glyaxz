@@ -1,110 +1,37 @@
-# 👋 Hello GitHub!
+# Hi, I'm Javier García Ruiz
 
-## 🚀 About Me
+SysOps Technician based in Granada, Spain. I manage systems and cloud and on-premises infrastructure, with experience in container platforms, IT operations, and backend development.
 
-I'm **Javier García Ruiz**, a Systems & Cloud Engineer based in Spain, focused on Linux infrastructure, Kubernetes platforms, cloud technologies, automation, and cybersecurity.
+🌐 **Portfolio:** [glyaxz.eu](https://glyaxz.eu) · 💼 **LinkedIn:** [jgarciar1803](https://www.linkedin.com/in/jgarciar1803/)
 
-- 💼 Hybrid Operations Technician @ T-Systems Iberia
-- ☁️ Cloud & Platform Engineering Enthusiast
-- 🐧 Linux Administrator
-- ☸️ Kubernetes & OpenShift Administrator
-- 🔐 Cybersecurity & Hardening Enthusiast
-- 🎓 Multiplatform Application Developer
-- 🎓 Network Systems & Administration Technician
-- 📍 Granada, Spain
+## Experience
 
----
+- **SysOps Technician — T-Systems Iberia** · April 2024–present
+  - Administration of physical and virtualized servers, cloud and on-premises environments, and Kubernetes and OpenShift clusters. Operations with WebLogic, Apache, Tomcat, Oracle, and PostgreSQL; monitoring with OBM and Grafana; and basic SAP support.
+- **Web Developer — Area F5** · March 2022–January 2024
+  - Backend development with Laravel, WordPress, and PrestaShop; database, version, and Linux service management. Contributed to DevOps tasks using Docker, Kubernetes, Helm, and KEDA.
+- **Service Technician Intern — Informática Técnica Granada** · March–June 2021
+  - Diagnosed and repaired Windows and Linux systems and devices, and supported server administration.
 
-## 🛠️ Core Technologies
+## Technologies
 
-### Cloud & Infrastructure
+- **Systems and infrastructure:** Linux, Windows, cloud, on-premises environments, and virtualization
+- **Containers and operations:** Kubernetes, OpenShift, Docker, Helm, KEDA, Grafana
+- **Middleware and databases:** WebLogic, Apache, Tomcat, Oracle, PostgreSQL
+- **Development:** Java, Laravel, WordPress, PrestaShop
 
-- Microsoft Azure
-- AWS
-- Google Cloud Platform
-- Open Telekom Cloud
-- VMware vSphere
-- Hyper-V
-- KVM
-- Oracle VM
+## Education and certifications
 
-### Containers & Platform Engineering
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)** · 2026
+  - [View credential](https://learn.microsoft.com/api/credentials/share/es-es/JavierGarcia-2490/FFF08E7913FB84B?sharingId)
+- **Kubernetes and Cloud Native Associate (KCNA)** · The Linux Foundation
+  - [View certificate](https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/92918769-6615-47cc-b5d5-1883ff02d00e-javier-garca-ruiz-f9be6c56-1627-4282-a629-a8376a95bfdc-certificate.pdf)
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** · 2025
+- **Specialization Course in Cybersecurity in Technology Environments** · IES Zaidín Vergeles, 2024
+- **Advanced Vocational Diploma in Multiplatform Application Development** · IES Politécnico Hermenegildo Lanz, 2023
+- **Vocational Diploma in Microcomputer Systems and Networks** · IES Aricel, 2021
 
-- Kubernetes
-- OpenShift
-- Docker
-- Helm
-- Container Runtime Management
+## Languages
 
-### Operating Systems
-
-- Linux
-- Windows Server
-- Solaris
-
-### Automation & Scripting
-
-- Bash
-- Python
-- Infrastructure Automation
-- DevOps Practices
-
-### Monitoring & Observability
-
-- OBM
-- System Monitoring
-- Incident Response
-- Performance Analysis
-
-### Databases
-
-- Oracle Database
-- PostgreSQL
-- MySQL
-
-### Middleware
-
-- Apache HTTP Server
-- Tomcat
-- Oracle WebLogic
-
----
-
-## 🤝 Soft Skills
-
-- ✅ Team Player
-- ✅ Problem Solving
-- ✅ Continuous Learning
-- ✅ Adaptability
-- ✅ Patience
-- ✅ Positive Mindset
-- ✅ Knowledge Sharing
-
----
-
-## 📜 Certifications
-
-- 🏆 Kubernetes and Cloud Native Associate (KCNA)
-- 🏆 Microsoft Certified: Azure Fundamentals (AZ-900)
-- 🏆 Kubernetes and Cloud Native Essentials (LFS250)
-
----
-
-## 🎯 Current Focus
-
-- Platform Engineering
-- Kubernetes Administration
-- Cloud Architecture
-- Linux Infrastructure
-- DevOps & Automation
-- Observability
-- DevSecOps
-- Cybersecurity
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/jgarciar1803
-
-> Building reliable, scalable and secure infrastructure one deployment at a time.
+- Spanish: native
+- English: B2 comprehension · B1 speaking and writing
