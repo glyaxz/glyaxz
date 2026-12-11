@@ -140,4 +140,4 @@ I'm a **Systems & Cloud Engineer** based in Granada, Spain, focused on Linux inf
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=glyaxz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="150">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=glyaxz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="150">
-</p>
+</p> 
