@@ -104,7 +104,15 @@ I'm a **Systems & Cloud Engineer** based in Granada, Spain, focused on Linux inf
 - **🤖 Local AI** – a local Qwen-based environment with agents and skills wired into VS Code, to reduce dependence on external AI platforms.
 
 ---
+## 🔗 GitHub Projects
 
+- [arr_stack](https://github.com/glyaxz/arr_stack)
+- [firefox](https://github.com/glyaxz/firefox)
+- [openclaw](https://github.com/glyaxz/openclaw)
+- [portfolio](https://github.com/glyaxz/portfolio)
+- [simple_docker_panel](https://github.com/glyaxz/simple_docker_panel)
+
+---
 ## 📜 Certifications
 
 - 🏆 **AZ-104** – Microsoft Certified: Azure Administrator Associate
